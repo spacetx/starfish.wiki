@@ -1,0 +1,1 @@
+I am a sidebar [threshold](http://www.scipy-lectures.org/packages/scikit-image/auto_examples/plot_threshold.html)
